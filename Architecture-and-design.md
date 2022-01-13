@@ -2,7 +2,7 @@
 
 Basically, nothing complex for now:
 
-![high level architecture](/assets/high-level-architecture.png "High level architecture")
+![high level architecture](./assets/high-level-architecture.png "High level architecture")
 
 | Component     | Responsibility                                                                                                                   |
 | ------------- | -------------------------------------------------------------------------------------------------------------------------------- |
